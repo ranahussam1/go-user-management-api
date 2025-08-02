@@ -1,0 +1,15 @@
+# Binaries
+*.exe
+*.out
+
+# Logs
+*.log
+access.log
+
+# OS system files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
